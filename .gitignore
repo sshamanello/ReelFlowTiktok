@@ -1,0 +1,21 @@
+# secrets
+config.py
+*.cookies
+*.cookie
+*cookies*.txt
+# local artifacts
+uploaded/
+__pycache__/
+.env
+config.py
+cookies*.txt
+cookies.txt
+__pycache__/
+*.pyc
+uploaded/
+inbox/*
+!inbox/.gitkeep
+!uploaded/.gitkeep
+videos.csv
+videos_*.csv
+rename_result.csv
