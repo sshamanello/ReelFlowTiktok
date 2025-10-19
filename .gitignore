@@ -1,21 +1,26 @@
-# secrets
-config.py
-*.cookies
-*.cookie
-*cookies*.txt
-# local artifacts
-uploaded/
-__pycache__/
-.env
-config.py
-cookies*.txt
-cookies.txt
+# Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# TikTok temp / runtime
+accounts/*/profile/
+accounts/*/cookies.json
+cookies.txt
+cookies_tiktok_*.txt
 uploaded/
-inbox/*
-!inbox/.gitkeep
-!uploaded/.gitkeep
-videos.csv
-videos_*.csv
-rename_result.csv
+inbox/
+*.log
+
+# System
+.DS_Store
+Thumbs.db
