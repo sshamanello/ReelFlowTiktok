@@ -35,8 +35,8 @@ SLOT_JITTER_MIN  = 5  # ±5 минут
 RUN_INTERVAL_SEC = 30  # частота проверок раннера
 
 # Телега
-TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN") or "7084684070:AAGmLufFvd5f6pugKqkdvJD41m2FzRAZS9U"
-TELEGRAM_CHAT_ID   = os.getenv("TELEGRAM_CHAT_ID") or "466688523"
+TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
+TELEGRAM_CHAT_ID   = os.getenv("TELEGRAM_CHAT_ID")
 
 # TZ Москва
 try:
